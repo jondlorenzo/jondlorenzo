@@ -1,13 +1,14 @@
 # Jonathan Delgadillo Lorenzo
 
-Data and AI systems engineer in Los Angeles (English / Español).
+Data and platform engineer in Los Angeles (English / Español).
 
-I build production data pipelines and applied AI workflows, mostly in healthcare and customer analytics, and translate messy operational reality into systems teams trust and run.
+I spend my career in 0-to-1 and early-stage environments, building data foundations and working with technical and non-technical teams to turn messy operations into systems people trust and use.
 
-- **Wellth (2023 to 2026):** Data Engineer & Data Analyst on a two-person team owning the HIPAA/HITRUST data estate across Medicare, Medicaid, and ACA programs (AWS Glue, Spark, Redshift, dbt, Airflow, Amazon Bedrock).
-- **Theta Equity Partners (2020 to 2022):** Data Scientist leading Fortune 500 and private-equity Customer Lifetime Value and valuation engagements; maintained four proprietary BTYD R packages.
-- **Inspirit AI (2021 to present):** AI/ML Instructor teaching Python and applied machine learning across ~200 student enrollments.
-- **Civic (Los Angeles):** Associate Board at [Shelter Partnership](https://www.shelterpartnership.org/) and Los Angeles Advisory Council for the [Hispanic Scholarship Fund](https://www.hsf.net/).
+- **Wellth (2023 to 2026):** Data Analyst & Data Engineer. Joined at the tail end of Series A as one of the first two data hires and helped build the HIPAA/HITRUST data foundation through Series C (AWS Glue, Spark, Redshift, dbt, Airflow, Amazon Bedrock).
+- **Theta Equity Partners (2020 to 2022):** Data Scientist at a bootstrapped customer-valuation firm founded by Wharton and Emory professors; led 10+ Fortune 500 and private-equity Customer Lifetime Value engagements and maintained four internal BTYD R packages.
+- **Harvard University (2019 to 2020):** Research Associate building SAS pipelines over ~7M Compustat records and archival/GIS research acknowledged in NBER Working Paper 28985.
+- **Independent AI instruction (2021 to present):** Teaching Python and applied AI through Inspirit AI across 200+ student enrollments at US and international partner schools.
+- **Civic (Los Angeles):** LA Advisory Council for the [Hispanic Scholarship Fund](https://www.hsf.net/) and Associate Board at [Shelter Partnership](https://shelterpartnership.org/).
 
 ### Elsewhere
 
