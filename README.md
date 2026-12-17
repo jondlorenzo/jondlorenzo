@@ -1,6 +1,6 @@
 # Jonathan Delgadillo Lorenzo
 
-Data and platform engineer in Los Angeles (English / Español). I build production data infrastructure, evaluation pipelines, and human-in-the-loop AI workflows, and I am moving toward Forward Deployed Engineer, Solutions Architect, and Applied AI roles.
+Data, platform, and forward-deployed engineer in Los Angeles (English / Español). I build production data infrastructure, evaluation pipelines, and human-in-the-loop AI workflows for regulated and operational teams.
 
 - **Wellth (2023 to 2026):** Data Analyst & Data Engineer. Joined at the tail end of Series A as one of the first two data hires and helped scale HIPAA/HITRUST data infrastructure through Series C (`Python`, `SQL`, `AWS Glue`, `Spark`, `Redshift`, `dbt`, `Airflow`, `Amazon Bedrock`).
 - **Theta Equity Partners (2020 to 2022):** Data Scientist. Led 10+ CLV, growth-strategy, and portfolio-valuation engagements for Fortune 500 and private-equity teams, and maintained four internal BTYD R packages.
